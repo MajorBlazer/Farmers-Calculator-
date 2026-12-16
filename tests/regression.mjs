@@ -24,3 +24,5 @@ inputs.acres.validity.valid=false;run();assert.ok(Number.isNaN(rows.results[0]))
 inputs.rp.valueAsNumber=0;run();assert.ok(Number.isNaN(rows.retentionout[2]));assert.ok(Number.isNaN(rows.retentionout[4]));
 
 console.log('12 legacy calculator cases passed.');
+
+assert.fail('Intentional branch protection verification — DO NOT MERGE');
