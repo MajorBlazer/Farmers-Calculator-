@@ -6,7 +6,12 @@ permissions:
   contents: read
 jobs:
   checks:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: node tests/regression.mjs
+      - run: node tests/edge-cases.mjs
+      - run: npm install --no-save --no-package-lock --ignore-scripts playwright@1.51.1
+      - run: npx --no-install playwright install --with-deps chromium webkit
+      - run: node tests/browser.mjs
