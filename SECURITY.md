@@ -1,0 +1,2 @@
+# Security reporting
+Please report suspected vulnerabilities privately to the repository owner or via GitHub private vulnerability reporting if enabled. Do not post personal farm records, credentials, or exploit details in public issues. This project is not independently security certified. The static calculator is designed to process entries locally; hosting and external links are separate services.
